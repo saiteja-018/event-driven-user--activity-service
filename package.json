@@ -1,0 +1,10 @@
+{
+  "name": "event-driven-user-activity-service",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Root scripts for the event-driven activity tracking microservice",
+  "scripts": {
+    "test:all": "npm --prefix api test && npm --prefix consumer test",
+    "test:all:docker": "docker-compose exec -T api npm test && docker-compose exec -T consumer npm test"
+  }
+}
